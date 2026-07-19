@@ -1,14 +1,17 @@
-name = "Digital Garden"
+name = "Sky Garden"
 license = "MIT"
-licenselink = "https://github.com/apvarun/digital-garden-hugo-theme/blob/master/LICENSE"
+licenselink = "https://github.com/skyth3r/sky-garden-hugo-theme/blob/main/LICENSE"
 description = "Build your own personal Digital Garden effortlessly with this Hugo theme"
-homepage = "https://github.com/apvarun/digital-garden-hugo-theme"
-demosite = "https://digital-garden-hugo-theme.vercel.app/"
+homepage = "https://github.com/skyth3r/sky-garden-hugo-theme"
 tags = ["Hugo", "theme", "digital garden", "blog", "modern", "responsive"]
 features = ["clean", "3 column", "minimal", "digital garden", "mobile", "personal", "responsive", "simple", "tailwind", "blog", "white"]
-min_version = "0.121.1"
+min_version = "0.87.0"
 
 [author]
-  name = "Varun A P"
-  homepage = "https://apvarun.com"
+  name = "Akash Goswami"
+  homepage = "https://akashgoswami.com"
 
+[original]
+  author = "Varun A P"
+  homepage = "https://apvarun.com"
+  repo = "https://github.com/apvarun/digital-garden-hugo-theme"

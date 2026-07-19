@@ -1,15 +1,15 @@
-# Digital Garden theme for Hugo
+# Sky Garden theme for Hugo
 
-![Latest Release](https://img.shields.io/github/tag/apvarun/digital-garden-hugo-theme.svg)
-![Digital Garden hugo theme](https://img.shields.io/github/license/apvarun/digital-garden-hugo-theme)
+![Latest Release](https://img.shields.io/github/tag/skyth3r/sky-garden-hugo-theme.svg)
+![Sky Garden hugo theme](https://img.shields.io/github/license/skyth3r/sky-garden-hugo-theme)
 ![Hugo generator](https://img.shields.io/badge/generator-hugo-brightgreen)
-<a href="https://twitter.com/intent/tweet?text=Digital%20Garden%20theme%20for%20Hugo%0Ahttps%3A//github.com/apvarun/digital-garden-hugo-theme"><img alt="Twitter URL" src="https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2Fapvarun%2Fdigital-garden-hugo-theme"></a>
+
+Sky Garden is a fork of the [Digital Garden Hugo Theme](https://github.com/apvarun/digital-garden-hugo-theme).
+It aims to add improvements and new features to the theme. This theme is what I use for my personal website.
 
 Build your own personal Digital Garden effortlessly with this Hugo theme
 
-[Live Demo](https://digital-garden-hugo-theme.vercel.app/) &nbsp; | &nbsp; [Documentation](https://digital-garden-hugo-theme.vercel.app/articles/installation/) &nbsp; | &nbsp; [Buy me a coffee](https://www.buymeacoffee.com/apvarun)
-
-![Digital Garden Icon](https://github.com/apvarun/digital-garden-hugo-theme/raw/main/images/digital-garden-logo.png)
+![Sky Garden Icon](https://raw.githubusercontent.com/skyth3r/sky-garden-hugo-theme/main/images/sky-garden-logo.png)
 
 **Features:**
 
@@ -25,28 +25,26 @@ Build your own personal Digital Garden effortlessly with this Hugo theme
 - Built-in 404 page
 - Google Analytics support
 - Sitemap and RSS feed for your content (OOTB with Hugo)
-- Newsletter support (Substack, Buttondown and Revue)
+- Newsletter support (Substack and Buttondown)
 
 ## Preview
 
-![Preview](https://github.com/apvarun/digital-garden-hugo-theme/raw/main/images/screenshot.png)
-
-➡️ &nbsp; [Open Live Demo](https://digital-garden-hugo-theme.vercel.app/)
+![Preview](https://raw.githubusercontent.com/skyth3r/sky-garden-hugo-theme/main/images/screenshot.png)
 
 ## Get the theme
 
-Minimum Hugo Version: **0.82.1**
+Minimum Hugo Version: **0.87.0**
 
 Run from the root of your Hugo site:
 
 ```sh
-git clone https://github.com/apvarun/digital-garden-hugo-theme.git themes/digitalgarden
+git clone https://github.com/skyth3r/sky-garden-hugo-theme.git themes/skygarden
 ```
 
 Alternatively, you can include this repository as a [git submodule](https://git-scm.com/docs/gitsubmodules). This makes it easier to update this theme if you have your Hugo site in git as well:
 
 ```sh
-git submodule add https://github.com/apvarun/digital-garden-hugo-theme.git themes/digitalgarden
+git submodule add https://github.com/skyth3r/sky-garden-hugo-theme.git themes/skygarden
 ```
 
 ## Setting up
@@ -55,7 +53,7 @@ git submodule add https://github.com/apvarun/digital-garden-hugo-theme.git theme
 
 ## Issues
 
-If you have a question, please [open an issue](https://github.com/apvarun/digital-garden-hugo-theme/issues) for help and to help those who come after you. The more information you can provide, the better!
+If you have a question, please [open an issue](https://github.com/skyth3r/sky-garden-hugo-theme/issues) for help and to help those who come after you. The more information you can provide, the better!
 
 ## Contributing
 
@@ -63,6 +61,8 @@ Contributions, issues, and feature requests are welcome! For major changes, plea
 
 <table>
   <tr>
+    <td align="center"><a href="https://github.com/Skyth3r"><img alt="Skyth3r"
+          src="https://avatars.githubusercontent.com/u/14279561?v=4" width="117" /><br />Skyth3r</a></td>
     <td align="center"><a href="https://github.com/apvarun"><img alt="apvarun"
           src="https://avatars.githubusercontent.com/u/8411309?v=4" width="117" /><br />apvarun</a></td>
     <td align="center"><a href="https://github.com/PetiPandaRou"><img alt="PetiPandaRou"
@@ -73,12 +73,10 @@ Contributions, issues, and feature requests are welcome! For major changes, plea
           src="https://avatars.githubusercontent.com/u/71837281?v=4" width="117" /><br />darmiel</a></td>
     <td align="center"><a href="https://github.com/ProfessorLogout"><img alt="ProfessorLogout"
           src="https://avatars.githubusercontent.com/u/13572444?v=4" width="117" /><br />ProfessorLogout</a></td>
-    <td align="center"><a href="https://github.com/marians"><img alt="marians"
-          src="https://avatars.githubusercontent.com/u/273727?v=4" width="117" /><br />marians</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/Skyth3r"><img alt="Skyth3r"
-          src="https://avatars.githubusercontent.com/u/14279561?v=4" width="117" /><br />Skyth3r</a></td>
+    <td align="center"><a href="https://github.com/marians"><img alt="marians"
+          src="https://avatars.githubusercontent.com/u/273727?v=4" width="117" /><br />marians</a></td>
     <td align="center"><a href="https://github.com/jbuchner-gg"><img alt="jbuchner-gg"
           src="https://avatars.githubusercontent.com/u/93672933?v=4" width="117" /><br />jbuchner-gg</a></td>
   </tr>
@@ -87,9 +85,3 @@ Contributions, issues, and feature requests are welcome! For major changes, plea
 ## License
 
 Licensed under [MIT](LICENSE)
-
-## 🤝 Support
-
-Give a ⭐️ if you like this project!
-
-<a href="https://www.buymeacoffee.com/apvarun" target="_blank" rel="noopener"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="145" alt="Buy Me A Coffee"></a>
