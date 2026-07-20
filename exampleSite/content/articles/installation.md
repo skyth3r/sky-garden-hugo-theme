@@ -1,6 +1,7 @@
 ---
 title: 1. Theme Installation
 date: 2021-12-19
+description: Install the theme in a new or existing Hugo website.
 images: 
 - https://raw.githubusercontent.com/apvarun/digital-garden-hugo-theme/main/images/digital-garden-logo.png
 ---
