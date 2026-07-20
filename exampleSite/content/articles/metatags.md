@@ -1,6 +1,7 @@
 ---
 title: 7. Metatags
 date: 2021-12-18
+description: Set default and page-specific metadata for search and social previews.
 ---
 
 Metatags are used to provide additional information about the page, usually used by search engines and social media websites / apps. It allows to customize your page's title, description, preview image and more.
