@@ -11,6 +11,6 @@ curl -fsSL -o "$tmp_dir/hugo.tar.gz" \
 tar -xzf "$tmp_dir/hugo.tar.gz" -C "$tmp_dir"
 
 make css
-HUGO_BASEURL="https://${VERCEL_URL:?Enable access to System Environment Variables}" \
+HUGO_BASEURL="${HUGO_BASEURL:-https://${VERCEL_URL:?Enable access to System Environment Variables}}" \
   "$tmp_dir/hugo" --source exampleSite --themesDir "$(dirname "$PWD")" \
   --theme "$(basename "$PWD")" --gc --minify
